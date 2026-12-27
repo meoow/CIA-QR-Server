@@ -52,7 +52,7 @@ The PC may use either Ethernet or Wi-Fi, provided both devices can communicate w
 Download the executable from the latest release.
 
 ```text
-send_cia_QR.exe
+CIA-QR-Server.exe
 ```
 
 No installation is necessary. Place the executable in any convenient location, such as your desktop.
@@ -297,25 +297,25 @@ Command-line options must appear before file and folder paths.
 ### Basic Usage
 
 ```cmd
-send_cia_QR.exe "D:\CIA Files\Application.cia"
+CIA-QR-Server.exe "D:\CIA Files\Application.cia"
 ```
 
 ### Multiple Files
 
 ```cmd
-send_cia_QR.exe "D:\CIA Files\First.cia" "D:\CIA Files\Second.cia"
+CIA-QR-Server.exe "D:\CIA Files\First.cia" "D:\CIA Files\Second.cia"
 ```
 
 ### Folder
 
 ```cmd
-send_cia_QR.exe "D:\CIA Files"
+CIA-QR-Server.exe "D:\CIA Files"
 ```
 
 ### Specify a LAN IP Address
 
 ```cmd
-send_cia_QR.exe --ip 192.168.1.50 "D:\CIA Files\Application.cia"
+CIA-QR-Server.exe --ip 192.168.1.50 "D:\CIA Files\Application.cia"
 ```
 
 The specified address must belong to a network interface on the PC.
@@ -323,13 +323,13 @@ The specified address must belong to a network interface on the PC.
 ### Specify an HTTP Port
 
 ```cmd
-send_cia_QR.exe --port 9000 "D:\CIA Files\Application.cia"
+CIA-QR-Server.exe --port 9000 "D:\CIA Files\Application.cia"
 ```
 
 ### Let Windows Select an Available Port
 
 ```cmd
-send_cia_QR.exe --port 0 "D:\CIA Files\Application.cia"
+CIA-QR-Server.exe --port 0 "D:\CIA Files\Application.cia"
 ```
 
 ### Change the Shutdown Delay
@@ -337,13 +337,13 @@ send_cia_QR.exe --port 0 "D:\CIA Files\Application.cia"
 Wait 10 seconds before automatically exiting:
 
 ```cmd
-send_cia_QR.exe --close-delay 10 "D:\CIA Files\Application.cia"
+CIA-QR-Server.exe --close-delay 10 "D:\CIA Files\Application.cia"
 ```
 
 ### Disable the Shutdown Delay
 
 ```cmd
-send_cia_QR.exe --close-delay 0 "D:\CIA Files\Application.cia"
+CIA-QR-Server.exe --close-delay 0 "D:\CIA Files\Application.cia"
 ```
 
 Keeping the default five-second delay is recommended.
@@ -351,7 +351,7 @@ Keeping the default five-second delay is recommended.
 ### Disable Automatic Shutdown
 
 ```cmd
-send_cia_QR.exe --no-auto-close "D:\CIA Files\Application.cia"
+CIA-QR-Server.exe --no-auto-close "D:\CIA Files\Application.cia"
 ```
 
 The application continues serving files until the user manually closes it.
@@ -359,7 +359,7 @@ The application continues serving files until the user manually closes it.
 ### Combine Multiple Options
 
 ```cmd
-send_cia_QR.exe --ip 192.168.1.50 --port 9000 --close-delay 10 "D:\CIA Files"
+CIA-QR-Server.exe --ip 192.168.1.50 --port 9000 --close-delay 10 "D:\CIA Files"
 ```
 
 ## Environment Variables
@@ -383,7 +383,7 @@ set CIA_QR_PORT=9000
 set CIA_QR_AUTO_CLOSE=1
 set CIA_QR_CLOSE_DELAY=10
 
-send_cia_QR.exe "D:\CIA Files\Application.cia"
+CIA-QR-Server.exe "D:\CIA Files\Application.cia"
 ```
 
 Automatic shutdown can be disabled using any of the following values:
