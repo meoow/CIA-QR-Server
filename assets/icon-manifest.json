@@ -1,0 +1,93 @@
+{
+  "app": "CIA QR Server",
+  "icon": "CIA-QR-Server.ico",
+  "bytes": 222865,
+  "sha256": "bf20824df5e3ddbfc1ccc68202d13a020515b9fce9fc1c563c92a60f4663fd54",
+  "frames": [
+    {
+      "size": 16,
+      "mode": "micro",
+      "encoding": "DIB",
+      "offset": 166,
+      "length": 1128,
+      "sha256": "2f478e58333ef6bdebfe4aa8fd09232f2a29c32efe7c9d1fbc2271afe1ffd575"
+    },
+    {
+      "size": 20,
+      "mode": "micro",
+      "encoding": "DIB",
+      "offset": 1294,
+      "length": 1720,
+      "sha256": "8654c67944b6fdf5f3b2e3a1e015129d35403590f3134268dd3def21b7154e06"
+    },
+    {
+      "size": 24,
+      "mode": "micro",
+      "encoding": "DIB",
+      "offset": 3014,
+      "length": 2440,
+      "sha256": "109ef3945d4b89ed8ffd4add86e13ec6f2fd5be72483eac1533d1bb4d5b6daf3"
+    },
+    {
+      "size": 32,
+      "mode": "micro",
+      "encoding": "DIB",
+      "offset": 5454,
+      "length": 4264,
+      "sha256": "e392e5c80171e9c11dd6ceb555cf5326f6c89b8725f6304b9be9cc802d974f31"
+    },
+    {
+      "size": 40,
+      "mode": "compact",
+      "encoding": "DIB",
+      "offset": 9718,
+      "length": 6760,
+      "sha256": "a19f10adb2757475de9475629b6401f409c4b72c6d296992a683649f6362794b"
+    },
+    {
+      "size": 48,
+      "mode": "compact",
+      "encoding": "DIB",
+      "offset": 16478,
+      "length": 9640,
+      "sha256": "1358cfe0d35d70718fb87b0acd1f37e87d803e011e3f72d66ac76bd383bd10e6"
+    },
+    {
+      "size": 64,
+      "mode": "compact",
+      "encoding": "DIB",
+      "offset": 26118,
+      "length": 16936,
+      "sha256": "16675aee8d1b821f19085337ec036379a53b397183ec99581c2c44c36f29a813"
+    },
+    {
+      "size": 96,
+      "mode": "medium",
+      "encoding": "DIB",
+      "offset": 43054,
+      "length": 38056,
+      "sha256": "cb001a170af88c8a8a5871f55bcaf3fd2f61fc12a1383c4f6bf332157251e771"
+    },
+    {
+      "size": 128,
+      "mode": "medium",
+      "encoding": "DIB",
+      "offset": 81110,
+      "length": 67624,
+      "sha256": "2094b41f2de97fd1148ebb2cec50674c4a139ce7501e749b77cf068453a8d57a"
+    },
+    {
+      "size": 256,
+      "mode": "full",
+      "encoding": "PNG",
+      "offset": 148734,
+      "length": 74131,
+      "sha256": "4017eed08d445349e8a229a244ad6ab1d4cc4c8696e8d90d83931ad3075a3310"
+    }
+  ],
+  "png_export": {
+    "file": "CIA-QR-Server-512.png",
+    "size": 512,
+    "sha256": "bb541961a96463c457f8eeedb656a43123c09f60c46517d3c8702c919f56b26e"
+  }
+}
