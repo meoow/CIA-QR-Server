@@ -399,50 +399,6 @@ These values are case-insensitive.
 
 Environment variables configured using `set` apply only to the current Command Prompt session and processes launched from it.
 
-## Optional Batch Launcher
-
-A batch launcher is not required. However, it can be useful if you want to apply custom settings while retaining drag-and-drop functionality.
-
-Create a file named `send_cia_QR.cmd` alongside the executable:
-
-```bat
-@echo off
-setlocal EnableExtensions DisableDelayedExpansion
-
-set "PROGRAM=%~dp0send_cia_QR.exe"
-
-rem Optional configuration
-set "CIA_QR_PORT=8080"
-set "CIA_QR_CLOSE_DELAY=5"
-set "CIA_QR_AUTO_CLOSE=1"
-
-rem Uncomment to override automatic IP detection.
-rem set "CIA_QR_IP=192.168.1.50"
-
-if not exist "%PROGRAM%" (
-    echo ERROR: Application executable not found.
-    pause
-    exit /b 1
-)
-
-start "" "%PROGRAM%" -- %*
-
-endlocal
-exit /b 0
-```
-
-The directory should contain:
-
-```text
-CIA QR Server/
-├── send_cia_QR.exe
-└── send_cia_QR.cmd
-```
-
-Drag files onto the `.cmd` launcher instead of the executable to use these settings.
-
-If you rename the executable, update the `PROGRAM` variable in the batch launcher accordingly.
-
 ## Network Information
 
 ### Automatic IP Detection
